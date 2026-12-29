@@ -1,0 +1,28 @@
+# Personal data — never commit your own library
+tracks.json
+tracks.json.cache.json
+classified.json
+batches/
+out/
+build_playlists.js
+*.xlsx
+*.csv
+artist_playlists.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+
+
+
+
+
+
+
+
+
+
+
+
